@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نتيجة الثانوية العامة 2026</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="top-bar"></div>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="logo-circle">
+                🎓
+            </div>
+
+            <h1>نتيجة الثانوية العامة 2026</h1>
+
+            <p>
+                استعلم عن النتيجة برقم الجلوس
+            </p>
+        </div>
+    </header>
+
+    <section class="search-section">
+
+        <div class="search-card">
+
+            <h2>الاستعلام عن النتيجة</h2>
+
+            <div class="search-box">
+                <input
+                    type="number"
+                    id="seatNumber"
+                    placeholder="أدخل رقم الجلوس">
+            </div>
+
+            <button id="searchBtn">
+                عرض النتيجة
+            </button>
+
+        </div>
+
+    </section>
+
+    <section id="loadingSection" class="loading-section">
+        <div class="loader"></div>
+        <p>جاري تحميل النتيجة...</p>
+    </section>
+
+    <section id="resultSection" class="result-section">
+
+        <div class="result-card">
+
+            <div class="student-header">
+
+                <div>
+                    <h2>بيانات الطالب</h2>
+                </div>
+
+                <div class="status success">
+                    ناجح
+                </div>
+
+            </div>
+
+            <div class="student-info">
+
+                <div class="info-box">
+                    <span>رقم الجلوس</span>
+                    <strong id="seatDisplay">0</strong>
+                </div>
+
+                <div class="info-box">
+                    <span>النسبة المئوية</span>
+                    <strong id="percentage">0%</strong>
+                </div>
+
+                <div class="info-box">
+                    <span>المجموع</span>
+                    <strong id="totalScore">0</strong>
+                </div>
+
+            </div>
+
+            <div class="result-title">
+                المواد الأساسية
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+
+                    <thead>
+                    <tr>
+                        <th>المادة</th>
+                        <th>الدرجة</th>
+                        <th>التقدير</th>
+                    </tr>
+                    </thead>
+
+                    <tbody id="subjectsTable">
+
+                    </tbody>
+
+                </table>
+            </div>
+
+            <div class="result-title">
+                المواد غير المضافة للمجموع
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+
+                    <thead>
+                    <tr>
+                        <th>المادة</th>
+                        <th>الدرجة</th>
+                        <th>التقدير</th>
+                    </tr>
+                    </thead>
+
+                    <tbody id="extraSubjectsTable">
+
+                    </tbody>
+
+                </table>
+            </div>
+
+            <div class="actions">
+
+                <button onclick="window.print()">
+                    طباعة النتيجة
+                </button>
+
+                <button class="secondary" onclick="location.reload()">
+                    بحث جديد
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        جميع الحقوق محفوظة © 2026
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
